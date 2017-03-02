@@ -44,3 +44,6 @@ Our advisor sat down with us and another team that had a similar project to talk
 ## Week 8
 ### i. Team Meeting
 Today we got together to work individually on coding the first working prototype of the website. This was an ideal type of meeting since we could all sit down and spend time working on the website as well as get quick feedback.
+
+### ii. Team Meeting
+While today is just a studio today where we were able to work side-by-side on the website, we were able to receive some valuable feedback from our advisor.
