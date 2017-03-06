@@ -59,8 +59,8 @@ Today is just a studio day where we work individually on creating the high resol
 
 ## Week 7
 ### i. Team Meeting
+Today we finished working on our deliverable low-fidelity wireframe along with comments of functional specifications. We also finished our 2 week development plan of coding the actual website. We also decided upon a bootstrap template to start building our website.
 
-###Today we finished working on our deliverable low-fidelity wireframe along with comments of functional specifications. We also finished our 2 week development plan of coding the actual website. We also decided upon a bootstrap template to start building our website.
 ### ii. Team Meeting
 Our advisor sat down with us and another team that had a similar project to talk about any improvements we could add to our website or just about things we had yet to think about before implementing and coding.
 
@@ -70,3 +70,6 @@ Today we got together to work individually on coding the first working prototype
 
 ### ii. Team Meeting
 While today is just a studio today where we were able to work side-by-side on the website, we were able to receive some valuable feedback from our advisor.
+
+### iii. Client Meeting
+We met up with our client so that we could update them on our progress and get feedback on our first prototype. We also able to gather more content while at the storefront.
