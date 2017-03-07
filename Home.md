@@ -1,5 +1,7 @@
 Welcome to the Froglanders wiki! In this section, we will be looking at a weekly breakdown of the Triton Dream Team's progress to redesign the Froglanders website.
 
+Currently staged at https://joeyca.github.io/froglandersapp/
+
 ## Week 1
 Although this initial week was a little rocky at the start, we finally were able to create our teams. The very first group meeting involved getting to know each other and brainstorming our potential clientele. From there, the Triton Dream Team was created.
 
