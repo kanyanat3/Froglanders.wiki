@@ -75,3 +75,7 @@ While today is just a studio today where we were able to work side-by-side on th
 
 ### iii. Client Meeting
 We met up with our client so that we could update them on our progress and get feedback on our first prototype. We also able to gather more content while at the storefront.
+
+## Week 9
+### i. Team Meeting
+Today was a simple studio day where we got to work together again. We focused more on fixing small details and figuring out what things everyone needs to work on individually before our next meeting.
