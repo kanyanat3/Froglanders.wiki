@@ -79,3 +79,6 @@ We met up with our client so that we could update them on our progress and get f
 ## Week 9
 ### i. Team Meeting
 Today was a simple studio day where we got to work together again. We focused more on fixing small details and figuring out what things everyone needs to work on individually before our next meeting.
+
+### ii. Team Meeting
+We met up again to see what changes needed to be made and to begin discussing our presentation plan. We did find a few bugs in the code that need to be fixed but we're close to being done with our final product.
