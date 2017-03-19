@@ -82,3 +82,13 @@ Today was a simple studio day where we got to work together again. We focused mo
 
 ### ii. Team Meeting
 We met up again to see what changes needed to be made and to begin discussing our presentation plan. We did find a few bugs in the code that need to be fixed but we're close to being done with our final product.
+
+## Week 10
+### i. Team Meeting
+Today we got together to flesh out any last minute changes before figuring out how to go about the final presentation.
+
+### ii. Team Meeting
+This meeting consisted of us working on the script, our timings, as well as transitioning for the final presentation
+
+### iii. Final Presentation
+We believe that this presentation went well and got some much needed feedback before the final product is due in 5 days. Updating some fonts and adding a sugar-free section was something we didn't think about.
