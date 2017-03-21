@@ -92,3 +92,6 @@ This meeting consisted of us working on the script, our timings, as well as tran
 
 ### iii. Final Presentation
 We believe that this presentation went well and got some much needed feedback before the final product is due in 5 days. Updating some fonts and adding a sugar-free section was something we didn't think about.
+
+## Finals Week
+We took a lot of the feedback from our final presentation to finalize the website. We are proud with our final product and hope you enjoy it as well.
